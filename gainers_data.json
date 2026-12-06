@@ -1666,11 +1666,11 @@
       "first_seen": "2026-12-05 11:45:55",
       "first_seen_price": 0.0366,
       "first_seen_change": 10.31,
-      "last_seen": "2026-12-06 14:01:10",
-      "current_price": 0.05903,
-      "current_change": 53.58,
+      "last_seen": "2026-12-06 14:15:57",
+      "current_price": 0.0601,
+      "current_change": 54.81,
       "best_rank": 1,
-      "appearances": 109,
+      "appearances": 110,
       "rank_history": [
         {
           "time": "2026-12-05 11:45:55",
@@ -2319,6 +2319,12 @@
           "rank": 4,
           "price": 0.05903,
           "change": 53.58
+        },
+        {
+          "time": "2026-12-06 14:15:57",
+          "rank": 2,
+          "price": 0.0601,
+          "change": 54.81
         }
       ],
       "total_duration": "0分钟",
@@ -8491,8 +8497,8 @@
           "change": 19.68
         }
       ],
-      "total_duration": "0分钟",
-      "exited_time": "2026-12-06 13:15:58"
+      "total_duration": "15分钟",
+      "exited_time": "2026-12-06 14:15:57"
     },
     "BASECAT": {
       "symbol": "BASECAT",
@@ -10809,11 +10815,11 @@
       "first_seen": "2026-12-06 11:01:11",
       "first_seen_price": 0.007909,
       "first_seen_change": 53.83,
-      "last_seen": "2026-12-06 14:01:10",
-      "current_price": 0.008963,
-      "current_change": 72.37,
+      "last_seen": "2026-12-06 14:15:57",
+      "current_price": 0.008894,
+      "current_change": 71.75,
       "best_rank": 1,
-      "appearances": 14,
+      "appearances": 15,
       "rank_history": [
         {
           "time": "2026-12-06 11:01:11",
@@ -10892,6 +10898,12 @@
           "rank": 1,
           "price": 0.008963,
           "change": 72.37
+        },
+        {
+          "time": "2026-12-06 14:15:57",
+          "rank": 1,
+          "price": 0.008894,
+          "change": 71.75
         }
       ],
       "total_duration": "0分钟",
@@ -11313,11 +11325,11 @@
       "first_seen": "2026-12-06 13:15:58",
       "first_seen_price": 0.02677,
       "first_seen_change": 18.21,
-      "last_seen": "2026-12-06 14:01:10",
-      "current_price": 0.02699,
-      "current_change": 19.78,
+      "last_seen": "2026-12-06 14:15:57",
+      "current_price": 0.02721,
+      "current_change": 20.84,
       "best_rank": 7,
-      "appearances": 5,
+      "appearances": 6,
       "rank_history": [
         {
           "time": "2026-12-06 13:15:58",
@@ -11342,6 +11354,12 @@
           "rank": 9,
           "price": 0.02699,
           "change": 19.78
+        },
+        {
+          "time": "2026-12-06 14:15:57",
+          "rank": 9,
+          "price": 0.02721,
+          "change": 20.84
         }
       ],
       "total_duration": "5小时14分",
@@ -13836,74 +13854,20 @@
     },
     "PROM": {
       "symbol": "PROM",
-      "first_seen": "2026-11-23 22:46:25",
-      "first_seen_price": 6.932,
-      "first_seen_change": 34.73,
-      "last_seen": "2026-11-24 00:46:53",
-      "current_price": 5.814,
-      "current_change": 33.14,
-      "best_rank": 3,
-      "appearances": 11,
+      "first_seen": "2026-12-06 14:15:57",
+      "first_seen_price": 4.349,
+      "first_seen_change": 21.13,
+      "last_seen": "2026-12-06 14:15:57",
+      "current_price": 4.349,
+      "current_change": 21.13,
+      "best_rank": 8,
+      "appearances": 2,
       "rank_history": [
         {
-          "time": "2026-11-23 22:46:25",
-          "rank": 4,
-          "price": 6.932,
-          "change": 34.73
-        },
-        {
-          "time": "2026-11-23 23:01:38",
-          "rank": 6,
-          "price": 6.663,
-          "change": 29.49
-        },
-        {
-          "time": "2026-11-23 23:16:59",
-          "rank": 9,
-          "price": 6.828,
-          "change": 27.35
-        },
-        {
-          "time": "2026-11-23 23:27:32",
-          "rank": 6,
-          "price": 6.793,
-          "change": 36.16
-        },
-        {
-          "time": "2026-11-23 23:31:14",
-          "rank": 4,
-          "price": 6.766,
-          "change": 34.83
-        },
-        {
-          "time": "2026-11-23 23:46:11",
+          "time": "2026-12-06 14:15:57",
           "rank": 8,
-          "price": 6.809,
-          "change": 29.38
-        },
-        {
-          "time": "2026-11-24 00:01:20",
-          "rank": 3,
-          "price": 6.529,
-          "change": 41.87
-        },
-        {
-          "time": "2026-11-24 00:15:55",
-          "rank": 3,
-          "price": 6.371,
-          "change": 35.19
-        },
-        {
-          "time": "2026-11-24 00:31:20",
-          "rank": 3,
-          "price": 6.417,
-          "change": 45.6
-        },
-        {
-          "time": "2026-11-24 00:46:53",
-          "rank": 3,
-          "price": 5.814,
-          "change": 33.14
+          "price": 4.349,
+          "change": 21.13
         }
       ],
       "total_duration": "2小时0分",
@@ -14391,11 +14355,11 @@
       "first_seen": "2026-12-06 12:45:57",
       "first_seen_price": 0.1794,
       "first_seen_change": 21.28,
-      "last_seen": "2026-12-06 14:01:10",
-      "current_price": 0.1784,
-      "current_change": 20.95,
+      "last_seen": "2026-12-06 14:15:57",
+      "current_price": 0.1772,
+      "current_change": 19.97,
       "best_rank": 6,
-      "appearances": 7,
+      "appearances": 8,
       "rank_history": [
         {
           "time": "2026-12-06 12:45:57",
@@ -14432,6 +14396,12 @@
           "rank": 8,
           "price": 0.1784,
           "change": 20.95
+        },
+        {
+          "time": "2026-12-06 14:15:57",
+          "rank": 10,
+          "price": 0.1772,
+          "change": 19.97
         }
       ],
       "total_duration": "2小时30分",
@@ -21090,11 +21060,11 @@
       "first_seen": "2026-12-06 01:46:03",
       "first_seen_price": 0.05892,
       "first_seen_change": 16.31,
-      "last_seen": "2026-12-06 14:01:10",
-      "current_price": 0.07423,
-      "current_change": 55.52,
+      "last_seen": "2026-12-06 14:15:57",
+      "current_price": 0.07488,
+      "current_change": 54.15,
       "best_rank": 1,
-      "appearances": 53,
+      "appearances": 54,
       "rank_history": [
         {
           "time": "2026-12-06 01:46:03",
@@ -21407,6 +21377,12 @@
           "rank": 3,
           "price": 0.07423,
           "change": 55.52
+        },
+        {
+          "time": "2026-12-06 14:15:57",
+          "rank": 3,
+          "price": 0.07488,
+          "change": 54.15
         }
       ],
       "total_duration": "15分钟",
@@ -26568,11 +26544,11 @@
       "first_seen": "2026-12-05 14:15:57",
       "first_seen_price": 0.0010388,
       "first_seen_change": 14.48,
-      "last_seen": "2026-12-06 14:01:10",
-      "current_price": 0.0015845,
-      "current_change": 56.42,
+      "last_seen": "2026-12-06 14:15:57",
+      "current_price": 0.0015534,
+      "current_change": 50.21,
       "best_rank": 1,
-      "appearances": 99,
+      "appearances": 100,
       "rank_history": [
         {
           "time": "2026-12-05 14:15:57",
@@ -27161,6 +27137,12 @@
           "rank": 2,
           "price": 0.0015845,
           "change": 56.42
+        },
+        {
+          "time": "2026-12-06 14:15:57",
+          "rank": 4,
+          "price": 0.0015534,
+          "change": 50.21
         }
       ],
       "total_duration": "0分钟",
@@ -35808,17 +35790,23 @@
       "first_seen": "2026-12-06 14:01:10",
       "first_seen_price": 0.0275,
       "first_seen_change": 21.4,
-      "last_seen": "2026-12-06 14:01:10",
+      "last_seen": "2026-12-06 14:15:57",
       "current_price": 0.0275,
-      "current_change": 21.4,
+      "current_change": 21.3,
       "best_rank": 7,
-      "appearances": 2,
+      "appearances": 3,
       "rank_history": [
         {
           "time": "2026-12-06 14:01:10",
           "rank": 7,
           "price": 0.0275,
           "change": 21.4
+        },
+        {
+          "time": "2026-12-06 14:15:57",
+          "rank": 7,
+          "price": 0.0275,
+          "change": 21.3
         }
       ],
       "total_duration": "59分钟",
@@ -35850,11 +35838,11 @@
       "first_seen": "2026-12-06 09:31:04",
       "first_seen_price": 0.024782,
       "first_seen_change": 31.32,
-      "last_seen": "2026-12-06 14:01:10",
-      "current_price": 0.024832,
-      "current_change": 28.18,
+      "last_seen": "2026-12-06 14:15:57",
+      "current_price": 0.024857,
+      "current_change": 28.14,
       "best_rank": 4,
-      "appearances": 20,
+      "appearances": 21,
       "rank_history": [
         {
           "time": "2026-12-06 09:31:04",
@@ -35969,6 +35957,12 @@
           "rank": 5,
           "price": 0.024832,
           "change": 28.18
+        },
+        {
+          "time": "2026-12-06 14:15:57",
+          "rank": 5,
+          "price": 0.024857,
+          "change": 28.14
         }
       ],
       "total_duration": "0分钟",
@@ -43527,11 +43521,11 @@
       "first_seen": "2026-12-06 13:15:58",
       "first_seen_price": 0.01948,
       "first_seen_change": 22.98,
-      "last_seen": "2026-12-06 14:01:10",
-      "current_price": 0.01975,
-      "current_change": 25.21,
+      "last_seen": "2026-12-06 14:15:57",
+      "current_price": 0.02044,
+      "current_change": 27.32,
       "best_rank": 6,
-      "appearances": 5,
+      "appearances": 6,
       "rank_history": [
         {
           "time": "2026-12-06 13:15:58",
@@ -43556,6 +43550,12 @@
           "rank": 6,
           "price": 0.01975,
           "change": 25.21
+        },
+        {
+          "time": "2026-12-06 14:15:57",
+          "rank": 6,
+          "price": 0.02044,
+          "change": 27.32
         }
       ],
       "total_duration": "14分钟",
@@ -48530,93 +48530,8 @@
       "exited_time": "2026-12-05 22:16:00"
     }
   },
-  "last_update": "2026-12-06 14:01:10",
+  "last_update": "2026-12-06 14:15:57",
   "history": [
-    {
-      "time": "2026-11-29 02:31:32",
-      "gainers": [
-        {
-          "rank": 1,
-          "symbol": "EVAA",
-          "price": 2.5088,
-          "change": 88.38,
-          "volume": "$8.31亿",
-          "exchange": ""
-        },
-        {
-          "rank": 2,
-          "symbol": "O",
-          "price": 1.004,
-          "change": 50.43,
-          "volume": "$5.46亿",
-          "exchange": ""
-        },
-        {
-          "rank": 3,
-          "symbol": "LAB",
-          "price": 0.03917,
-          "change": 27.14,
-          "volume": "$1.72亿",
-          "exchange": ""
-        },
-        {
-          "rank": 4,
-          "symbol": "IDOL",
-          "price": 0.020473,
-          "change": 24.91,
-          "volume": "$1.32亿",
-          "exchange": ""
-        },
-        {
-          "rank": 5,
-          "symbol": "TAG",
-          "price": 0.0005364,
-          "change": 19.16,
-          "volume": "$2.23亿",
-          "exchange": ""
-        },
-        {
-          "rank": 6,
-          "symbol": "1000TAG",
-          "price": 0.5368,
-          "change": 18.97,
-          "volume": "$1182.02万",
-          "exchange": "bybit2"
-        },
-        {
-          "rank": 7,
-          "symbol": "ACE",
-          "price": 0.08384,
-          "change": 17.69,
-          "volume": "$2.42亿",
-          "exchange": ""
-        },
-        {
-          "rank": 8,
-          "symbol": "ELSA",
-          "price": 0.10808,
-          "change": 15.78,
-          "volume": "$6771.07万",
-          "exchange": ""
-        },
-        {
-          "rank": 9,
-          "symbol": "NESA",
-          "price": 0.264,
-          "change": 15.0,
-          "volume": "$142.00万",
-          "exchange": "bybit2"
-        },
-        {
-          "rank": 10,
-          "symbol": "NES",
-          "price": 0.2646,
-          "change": 14.82,
-          "volume": "$1635.91万",
-          "exchange": ""
-        }
-      ]
-    },
     {
       "time": "2026-11-29 02:37:25",
       "gainers": [
@@ -109731,9 +109646,102 @@
           "exchange": ""
         }
       ]
+    },
+    {
+      "time": "2026-12-06 14:15:57",
+      "gainers": [
+        {
+          "rank": 1,
+          "symbol": "AVAAI",
+          "price": 0.008894,
+          "change": 71.75,
+          "volume": "$4309.94万",
+          "exchange": ""
+        },
+        {
+          "rank": 2,
+          "symbol": "STRK",
+          "price": 0.0601,
+          "change": 54.81,
+          "volume": "$22.67亿",
+          "exchange": ""
+        },
+        {
+          "rank": 3,
+          "symbol": "POWER",
+          "price": 0.07488,
+          "change": 54.15,
+          "volume": "$8031.68万",
+          "exchange": ""
+        },
+        {
+          "rank": 4,
+          "symbol": "CKB",
+          "price": 0.0015534,
+          "change": 50.21,
+          "volume": "$6.67亿",
+          "exchange": ""
+        },
+        {
+          "rank": 5,
+          "symbol": "IDOL",
+          "price": 0.024857,
+          "change": 28.14,
+          "volume": "$4340.93万",
+          "exchange": ""
+        },
+        {
+          "rank": 6,
+          "symbol": "FHE",
+          "price": 0.02044,
+          "change": 27.32,
+          "volume": "$4230.85万",
+          "exchange": ""
+        },
+        {
+          "rank": 7,
+          "symbol": "NAORIS",
+          "price": 0.0275,
+          "change": 21.3,
+          "volume": "$1499.49万",
+          "exchange": ""
+        },
+        {
+          "rank": 8,
+          "symbol": "PROM",
+          "price": 4.349,
+          "change": 21.13,
+          "volume": "$1897.36万",
+          "exchange": ""
+        },
+        {
+          "rank": 9,
+          "symbol": "ZETA",
+          "price": 0.02721,
+          "change": 20.84,
+          "volume": "$3084.81万",
+          "exchange": ""
+        },
+        {
+          "rank": 10,
+          "symbol": "ARX",
+          "price": 0.1772,
+          "change": 19.97,
+          "volume": "$3252.22万",
+          "exchange": ""
+        }
+      ]
     }
   ],
   "exit_history": [
+    {
+      "symbol": "ZKJ",
+      "exited_time": "2026-12-06 14:15:57",
+      "total_duration": "15分钟",
+      "best_rank": 10,
+      "first_price": 0.00605,
+      "final_price": 0.00602
+    },
     {
       "symbol": "JELLYJELLY",
       "exited_time": "2026-12-06 14:01:10",
@@ -110125,14 +110133,6 @@
       "best_rank": 10,
       "first_price": 0.006163,
       "final_price": 0.006163
-    },
-    {
-      "symbol": "ZKJ",
-      "exited_time": "2026-12-06 01:46:03",
-      "total_duration": "29分钟",
-      "best_rank": 9,
-      "first_price": 0.00604,
-      "final_price": 0.00615
     }
   ]
 }
